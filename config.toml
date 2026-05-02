@@ -1,0 +1,15 @@
+baseURL = "https://github.com/OlimKhai/os-course-project"
+languageCode = "ru-ru"
+title = "OS Course Project - Olim Khai"
+theme = "PaperMod"
+
+[params]
+description = "Individual project for Operating Systems course"
+author = "Хайдаров Олим"
+
+[languages]
+[labguages.ru]
+languageName = "Russian"
+weight = 1
+[Languages.en]
+weight = 2
